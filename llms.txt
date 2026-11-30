@@ -4,9 +4,9 @@
 
 Dataset version: 2.0
 Methodology version: 2.0
-Dataset updated: 2026-11-23
-NOAA recent observations through: 2026-11-15
-EIA electricity period: 2026-08
+Dataset updated: 2026-11-30
+NOAA recent observations through: 2026-11-25
+EIA electricity period: 2026-09
 
 ## Canonical resources
 - Climate Index: https://outdoorsteamsauna.com/climate-index/
