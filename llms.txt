@@ -4,8 +4,8 @@
 
 Dataset version: 2.0
 Methodology version: 2.0
-Dataset updated: 2026-11-30
-NOAA recent observations through: 2026-11-25
+Dataset updated: 2026-12-07
+NOAA recent observations through: 2026-12-05
 EIA electricity period: 2026-09
 
 ## Canonical resources
